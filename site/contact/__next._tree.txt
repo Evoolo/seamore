@@ -13,4 +13,4 @@
 :HL["/seamore/_next/static/media/ee39438b855ed712-s.p.3ao_lmqnh97f7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"contact","h":64,"c":"$Q2"}]]
-0:{"b":"Jp44GE28WiEngLoyRKKoo","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Bu8eDP2kG7zFW7Db65mh8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
